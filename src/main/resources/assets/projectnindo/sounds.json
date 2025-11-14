@@ -1,0 +1,58 @@
+{
+  "rinnesharingan": {
+    "sounds": [
+      {
+        "name": "projectnindo:rinne-sharingan",
+        "stream": false
+      }
+    ]
+  },
+  "intro": {
+    "sounds": [
+      {
+        "name": "projectnindo:attack-on-titan-rojo",
+        "stream": false
+      }
+    ]
+  },
+  "blood": {
+    "sounds": [
+      {
+        "name": "projectnindo:death-splat",
+        "stream": false
+      }
+    ]
+  },
+  "sharingan": {
+    "sounds": [
+      {
+        "name": "projectnindo:sharingan-sfx",
+        "stream": false
+      }
+    ]
+  },
+  "zehahaha": {
+    "sounds": [
+      {
+        "name": "projectnindo:zehahaha_laugh",
+        "stream": false
+      }
+    ]
+  },
+  "zeitflammen": {
+    "sounds": [
+      {
+        "name": "projectnindo:zeitflammen_voiceline.wav",
+        "stream": false
+      }
+    ]
+  },
+  "zeitflammensound": {
+    "sounds": [
+      {
+        "name": "projectnindo:zeitflammen",
+        "stream": false
+      }
+    ]
+  }
+}

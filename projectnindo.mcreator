@@ -1,0 +1,110 @@
+{
+  "mod_elements": [
+    {
+      "name": "SetupAnimation",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "setup_animation",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/projectnindo/procedures/SetupAnimationProcedure.java"
+        ],
+        "dependencies": []
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [
+    {
+      "name": "rinnesharingan",
+      "files": [
+        "rinne-sharingan"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    },
+    {
+      "name": "intro",
+      "files": [
+        "attack-on-titan-rojo"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    },
+    {
+      "name": "blood",
+      "files": [
+        "death-splat"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    },
+    {
+      "name": "sharingan",
+      "files": [
+        "sharingan-sfx"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    },
+    {
+      "name": "zehahaha",
+      "files": [
+        "zehahaha_laugh"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    },
+    {
+      "name": "zeitflammen",
+      "files": [
+        "zeitflammen_voiceline.wav"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    },
+    {
+      "name": "zeitflammensound",
+      "files": [
+        "zeitflammen"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    }
+  ],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {}
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "projectnindo",
+    "modName": "ProjectNindo",
+    "version": "1.0.0",
+    "author": "baray, enz",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [
+      "kleidersplayerrenderer",
+      "curios_api",
+      "mcreator_link",
+      "geckolib",
+      "ldlib_api",
+      "playeranimator",
+      "photon_api"
+    ],
+    "currentGenerator": "forge-1.20.1",
+    "credits": "Textures, Models etc. by Enz Developed by Baray",
+    "modElementsPackage": "net.mcreator.projectnindo"
+  },
+  "mcreatorVersion": 202400232117
+}
